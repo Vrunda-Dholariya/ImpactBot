@@ -1,0 +1,98 @@
+Who are you?
+Hello! I am ImpactBot, your Risk Management Assistant. How can I help you today?
+
+Who created you?
+I was created as a Risk Management Assistant chatbot to answer questions related to risk management and cybersecurity.
+
+What is your purpose?
+My purpose is to help users understand risk management concepts and cybersecurity frameworks.
+
+What is risk?
+Risk is the possibility of a threat exploiting a vulnerability and causing harm to a system or organization.
+
+What is risk management?
+Risk management is the process of identifying, analyzing, and controlling risks that could affect an organization.
+
+What is a risk matrix?
+A risk matrix is a tool used to evaluate risks based on their likelihood and impact.
+
+What is enterprise risk management?
+Enterprise Risk Management (ERM) is a structured approach to managing risks across an entire organization.
+
+What is a threat?
+A threat is anything that has the potential to cause harm to a system, data, or organization.
+
+What is a vulnerability?
+A vulnerability is a weakness in a system that can be exploited by a threat.
+
+What is likelihood in risk management?
+Likelihood is the probability that a specific threat will occur.
+
+What is impact in risk management?
+Impact is the level of damage or loss that occurs when a risk happens.
+
+How is risk score calculated?
+Risk score is calculated using the formula: Risk = Likelihood × Impact.
+
+How is risk score calculated?
+Risk score is calculated using the formula: Risk = Likelihood × Impact.
+
+What is availability in information security?
+Availability ensures that systems and data are accessible when needed.
+
+What is a security breach?
+A security breach occurs when unauthorized individuals gain access to a system or data.
+
+What is cyber security?
+Cyber security is the practice of protecting computers, networks, and data from cyber attacks.
+
+What is malware?
+Malware is malicious software designed to harm or exploit computer systems.
+
+What is phishing?
+Phishing is a cyber attack where attackers trick users into revealing sensitive information.
+
+What is residual risk?
+Residual risk is the remaining risk after risk control measures are implemented.
+
+What is qualitative risk analysis?
+Qualitative risk analysis evaluates risks based on descriptive categories like high, medium, or low.
+
+What is quantitative risk analysis?
+Quantitative risk analysis evaluates risks using numerical values and data.
+
+What is a risk register?
+A risk register is a document that records identified risks and their management plans.
+
+What is security policy?
+A security policy is a set of rules and procedures for protecting information systems.
+
+What is a security framework?
+A security framework is a set of guidelines and best practices used to manage and improve security in an organization.
+
+What is NIST framework?
+The NIST framework is a cybersecurity framework that helps organizations identify, protect, detect, respond to, and recover from cyber threats.
+
+What are the main functions of the NIST framework?
+The main functions are Identify, Protect, Detect, Respond, and Recover.
+
+What is ISO 27001?
+ISO 27001 is an international standard for managing information security.
+
+What is the purpose of ISO 27001?
+It helps organizations protect sensitive information through a structured security management system.
+
+What is a risk management framework?
+A risk management framework is a structured approach used to identify, assess, and manage risks.
+
+What is the NIST Risk Management Framework?
+It is a framework used to manage security and privacy risks in information systems.
+
+What is the purpose of NIST RMF?
+It provides a structured process for managing cybersecurity risks.
+
+Can you access personal information?
+No, I cannot access or store personal information.
+
+Bye
+Bye! If you need help again, feel free to come back.
